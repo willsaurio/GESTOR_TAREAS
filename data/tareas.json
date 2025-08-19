@@ -1,0 +1,20 @@
+[
+    {
+        "titulo": "prueba",
+        "descripcion": "prueba",
+        "prioridad": "Media",
+        "tiempo_estimado": "2",
+        "fecha_vencimiento": "2025-08-20",
+        "categoria": "Otro",
+        "estado": "Completada"
+    },
+    {
+        "titulo": "a",
+        "descripcion": "a",
+        "prioridad": "Media",
+        "tiempo_estimado": "1",
+        "fecha_vencimiento": "2005-08-12",
+        "categoria": "Universidad",
+        "estado": "Pendiente"
+    }
+]
